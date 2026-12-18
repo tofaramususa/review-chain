@@ -1,0 +1,10 @@
+{
+  "name": "review-chain",
+  "version": "1.0.0",
+  "description": "Coordinate a three-stage review of a change: a line-level bug hunt, a staff-engineer system review, and a fresh requirements check, each run independently then reconciled into one merged report.",
+  "author": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
+  "homepage": "https://github.com/tofaramususa/review-chain",
+  "repository": "https://github.com/tofaramususa/review-chain",
+  "license": "MIT",
+  "keywords": ["code-review", "orchestration", "subagents", "pull-request", "skills"]
+}

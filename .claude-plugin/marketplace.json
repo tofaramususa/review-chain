@@ -1,0 +1,8 @@
+{
+  "name": "review-chain",
+  "owner": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
+  "metadata": { "description": "A Claude Code skill that coordinates a three-stage code review.", "version": "1.0.0" },
+  "plugins": [
+    { "name": "review-chain", "source": "./", "description": "Coordinate a three-stage review of a change: a line-level bug hunt, a staff-engineer system review, and a fresh requirements check, each run independently then reconciled into one merged report.", "version": "1.0.0", "category": "development" }
+  ]
+}
